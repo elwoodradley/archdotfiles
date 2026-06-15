@@ -1,0 +1,14 @@
+downgrade
+gtk-engine-murrine
+gtk-engine-murrine-debug
+gtk2
+gtk2-debug
+nordic-theme
+pokemon-colorscripts-git
+ttf-victor-mono
+wallust
+wallust-debug
+wlogout
+wlogout-debug
+yay-bin
+yay-bin-debug

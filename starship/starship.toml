@@ -1,0 +1,61 @@
+add_newline = true
+
+format = """
+[](#5e81ac)\
+$os\
+$username\
+$hostname\
+[](bg:#81a1c1 fg:#5e81ac)\
+$directory\
+[](bg:#88c0d0 fg:#81a1c1)\
+$git_branch\
+$git_status\
+[](fg:#88c0d0)\
+$fill\
+$cmd_duration\
+$line_break\
+$character"""
+
+[fill]
+symbol = " "
+
+[os]
+disabled = false
+style = "bg:#5e81ac fg:#eceff4"
+
+[os.symbols]
+Arch = " "
+
+[username]
+show_always = true
+style_user = "bg:#5e81ac fg:#eceff4"
+style_root = "bg:#5e81ac fg:#eceff4"
+format = '[ $user]($style)'
+
+[hostname]
+ssh_only = false
+style = "bg:#5e81ac fg:#eceff4"
+format = '[@$hostname ]($style)'
+
+[directory]
+style = "bg:#81a1c1 fg:#2e3440"
+format = "[ $path ]($style)"
+truncation_length = 3
+
+[git_branch]
+symbol = ""
+style = "bg:#88c0d0 fg:#2e3440"
+format = '[ $symbol $branch ]($style)'
+
+[git_status]
+style = "bg:#88c0d0 fg:#2e3440"
+format = '[$all_status$ahead_behind ]($style)'
+
+[cmd_duration]
+min_time = 500
+style = "fg:#ebcb8b"
+format = "[ took $duration ]($style)"
+
+[character]
+success_symbol = "[❯](bold #a3be8c)"
+error_symbol = "[❯](bold #bf616a)"
